@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case study: Lead-management API · Dave Jimenez</title>
+  <meta name="description" content="How I built and led the backend of a lead-management platform with NestJS, Supabase and a GoHighLevel CRM integration.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Dave Jimenez</a>
+      <nav><a href="../index.html#work">Work</a><a href="../index.html#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="wrap">
+        <a class="back" href="../index.html#work">← Back to work</a>
+        <h1>Lead-management API</h1>
+        <p class="lead">
+          Backend for a platform that takes leads from web scrapers, stores them in Postgres, syncs them to a CRM, and
+          tracks each one through to legal follow-up. I built most of the API and led the intern team that worked on it.
+        </p>
+        <ul class="tags"><li>NestJS</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>BullMQ</li><li>Redis</li><li>GoHighLevel</li><li>GitHub Actions</li></ul>
+        <div class="stats">
+          <div class="stat"><b>6 / 10</b><span>API modules I built</span></div>
+          <div class="stat"><b>107</b><span>database migrations</span></div>
+          <div class="stat"><b>603 / 789</b><span>tests I wrote</span></div>
+          <div class="stat"><b>1,977</b><span>leads backfilled to the CRM</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-body">
+      <div class="wrap">
+        <p class="note">The code is private client work, so this page describes it without screenshots or source.</p>
+
+        <h2>Context</h2>
+        <p>
+          MetaWatt runs a business that depends on finding leads, contacting them, and following each case through legal steps.
+          Leads came in from several scrapers, sales worked in GoHighLevel (a CRM), and the data had to stay consistent between the two.
+        </p>
+        <pre class="note">Scrapers → API → Postgres (Supabase) → GoHighLevel CRM → legal tracking</pre>
+
+        <h2>My role</h2>
+        <p>
+          Backend team lead, part-time, from January 2026. I designed and built most of the API and owned the database schema.
+          I also reviewed the interns' work and ran releases.
+        </p>
+
+        <h2>What I built</h2>
+        <ul>
+          <li><b>API modules.</b> 6 of the 10 NestJS modules, including lead ingestion, filtering and bulk status updates.</li>
+          <li><b>Database.</b> 107 migrations on Supabase Postgres. I added row-level security policies to 31 tables so every
+            table has explicit access rules, not just the ones the app happens to query.</li>
+          <li><b>CRM sync.</b> Qualified leads are pushed to GoHighLevel through a job queue that retries failed calls, and
+            GoHighLevel's webhooks update pipeline stages back in our database. Webhook signatures are checked before
+            anything is written. When the integration went live I backfilled 1,977 existing leads.</li>
+          <li><b>API protection.</b> API keys for each caller (scrapers and internal services), rate limits, and error monitoring.</li>
+          <li><b>Testing.</b> 603 of the project's 789 tests.</li>
+        </ul>
+
+        <h2>A bug worth mentioning</h2>
+        <p>
+          The analytics dashboard reported fewer leads than the database held. Its queries stopped at 1,000 rows without
+          any error, so totals looked plausible but were wrong. I changed the queries so the dashboard counts all
+          3,961 leads.
+        </p>
+
+        <h2>Leading the team</h2>
+        <ul>
+          <li>Reviewed 123 pull requests and merged 148.</li>
+          <li>Ran more than 100 production releases.</li>
+          <li>Set up CI/CD in GitHub Actions for 5 repositories.</li>
+          <li>Wrote the team's onboarding and Git guides.</li>
+        </ul>
+
+        <h2>Also at MetaWatt</h2>
+        <p>
+          On the company's Eduverse learning platform I shipped a pipeline that turns bug reports into ClickUp tasks,
+          session timeouts, and Mux video uploads.
+        </p>
+
+        <p style="margin-top:40px"><a href="../index.html#work">← Back to work</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Dave Angelo D. Jimenez · <a href="mailto:ddjimenez555@gmail.com">ddjimenez555@gmail.com</a></div></footer>
+</body>
+</html>

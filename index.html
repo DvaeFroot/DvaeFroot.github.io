@@ -1,47 +1,190 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <link rel="stylesheet" type="text/css" href="index.css" />
-  </head>
-  <body>
-    <div class="main-wrapper">
-      <div class="header-wrapper"><h1>ABOUT ME</h1></div>
-      <hr align="center" />
-      <p><b>NAME:</b> Dave Angelo D. Jimenez</p>
-      <p><b>NICKNAME:</b> Dave</p>
-      <p><b>FAVORITE CMSC SUBJECT:</b> CMSC 22</p>
-      <p><b>WHY?</b></p>
-      <div class="paragraph-wrapper">
-        <p>
-          CMSC 22 was not my best subject for the A.Y. 2021-2022 1st Semester,
-          but it was the subject I had the most fun with. Developing a game
-          using only a graphics library was something I thought I could never do
-          but I did. Implementing the systems I was familiar with from other
-          game engines from scratch was satisfying and it also allowed me to
-          gain a better understanding of the internals of game engines.
-        </p>
-      </div>
-      <p><b>FAVORITE GE:</b> Ethics 1</p>
-      <p><b>Why?</b></p>
-      <div class="paragraph-wrapper">
-        <p>I had a chill teacher for Ethics 1.</p>
-      </div>
-      <p><b>FAVORITE PROGRAMMING LANGUAGE:</b> C#</p>
-      <p><b>WHY?</b></p>
-      <div class="paragraph-wrapper">
-        <p>
-          While C# has a lot of uses, I am particularly interested in how often
-          it is used for game development and modding. It is the Unity Engine's primary
-          programming language as well as some popular games' programming
-          language such as Stardew Valley, Risk of Rain 2 as well as Terraria. While the base
-          games can already provide so much content, the ability to add
-          user-made content easily makes games almost infinitely playable. I
-          think that it is also because C# is the programming language used that
-          content of games like Stardew Valley and Terraria are easily
-          extensible through modding.
-        </p>
-      </div>
-      <p><b>FAVORITE FOOD:</b> Burger</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dave Jimenez · Full-Stack Developer</title>
+  <meta name="description" content="Dave Angelo D. Jimenez: full-stack developer and junior DevOps engineer. NestJS, Supabase/Postgres, React/Next.js, Docker.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="#top">Dave Jimenez</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-  </body>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Dave Angelo D. Jimenez</h1>
+        <p class="role">Full-stack developer · Junior DevOps engineer</p>
+        <p class="lead">
+          I build backends and the infrastructure under them. I led the backend of a lead-management platform
+          (NestJS, Supabase, CRM integration) and its intern team, and I deployed and hardened a government records system
+          on air-gapped servers. Based in Quezon City, Philippines, and open to remote roles.
+        </p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:ddjimenez555@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/DvaeFroot">GitHub</a>
+          <a class="btn" href="#work">See my work</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>100+</b><span>production releases run</span></div>
+          <div class="stat"><b>123</b><span>pull requests reviewed as team lead</span></div>
+          <div class="stat"><b>31</b><span>tables secured with row-level security</span></div>
+          <div class="stat"><b>11 / 16</b><span>security audit findings closed</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <h2>Selected work</h2>
+
+        <article class="card">
+          <h3>Lead-management API</h3>
+          <p class="meta">MetaWatt · Backend team lead · 2026–present</p>
+          <p>
+            Backend for a platform that takes leads from web scrapers, stores them in Postgres, syncs them to a CRM,
+            and tracks them through to legal follow-up.
+          </p>
+          <ul>
+            <li>Built 6 of the API's 10 NestJS modules, with 107 database migrations and 603 of its 789 tests.</li>
+            <li>Integrated GoHighLevel CRM through a retrying job queue and signed webhooks, then backfilled 1,977 leads.</li>
+            <li>Added row-level security to 31 tables, plus API keys, rate limits and error monitoring.</li>
+            <li>Led the intern team: reviewed 123 pull requests, set up CI/CD for 5 repositories, wrote onboarding guides.</li>
+          </ul>
+          <ul class="tags"><li>NestJS</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>BullMQ</li><li>Redis</li><li>GitHub Actions</li></ul>
+          <div class="links"><a href="case-studies/lead-management-api.html">Read the case study →</a></div>
+        </article>
+
+        <article class="card">
+          <h3>Air-gapped government deployment</h3>
+          <p class="meta">Sage Business Solutions · Junior DevOps consultant · 2026</p>
+          <p>
+            Deployed and secured a records system for a Philippine government financial agency on on-premise servers
+            with no internet access.
+          </p>
+          <ul>
+            <li>Shipped 3 releases from offline packages, with verified backups and 2–6 minutes of downtime each.</li>
+            <li>Closed 11 of 16 security audit (VAPT) findings: TLS hardening, HTTPS, security headers, SQL encryption.</li>
+            <li>Fixed 4 vendor installer defects and wrote the runbooks the agency's IT team now uses.</li>
+          </ul>
+          <ul class="tags"><li>Windows Server</li><li>IIS</li><li>SQL Server</li><li>Active Directory</li><li>PowerShell</li><li>React</li></ul>
+          <div class="links"><a href="case-studies/air-gapped-deployment.html">Read the case study →</a></div>
+        </article>
+
+        <article class="card">
+          <h3>ML CheatSheet: game data API and frontend</h3>
+          <p class="meta">Personal project · 2026</p>
+          <img src="assets/mlegends-champion.webp" alt="ML CheatSheet champion page showing base stats, abilities and skins" loading="lazy" width="1200" height="755">
+          <p>
+            A NestJS API that scrapes the Mobile Legends wiki every day, records every change in Postgres, and serves it
+            behind tiered rate limits for RapidAPI. A Next.js frontend shows champions, items and the history of each scrape.
+          </p>
+          <ul>
+            <li>Scheduled scraping of about 135 champions and 131 items, with a per-run audit log and field-level change history.</li>
+            <li>Read and admin access through separate keys, checked in constant time; daily rate limits per subscription tier.</li>
+            <li>OpenAPI docs, a Bruno request collection, multi-stage Docker builds, deployed to Fly.io.</li>
+          </ul>
+          <ul class="tags"><li>NestJS</li><li>Supabase</li><li>Cheerio</li><li>Next.js 16</li><li>React 19</li><li>Docker</li><li>Fly.io</li></ul>
+          <div class="links">
+            <a href="https://github.com/DvaeFroot/mlegends-api">API code →</a>
+            <a href="https://github.com/DvaeFroot/mlegends-ui">Frontend code →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="when">Jul 2026 – Dec 2026</div>
+          <div>
+            <h3>Junior DevOps Consultant &amp; Frontend Developer <span class="org">· Sage Business Solutions</span></h3>
+            <p>Air-gapped deployment and security hardening for a government agency. React and TypeScript screens for role management, checkbook management and an overview dashboard.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Jun 2026 – Jul 2026</div>
+          <div>
+            <h3>Backend &amp; API Development Intern <span class="org">· Sage Business Solutions</span></h3>
+            <p>Django REST APIs for a financial ledger on PostgreSQL and TigerBeetle: invoices, audit logs, idempotency. Fixed a TigerBeetle startup failure caused by Docker seccomp/io_uring limits.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Jan 2026 – present</div>
+          <div>
+            <h3>Backend Team Lead (part-time) <span class="org">· MetaWatt</span></h3>
+            <p>Lead-management API and intern team lead. Also shipped features for the Eduverse learning platform: a bug-report pipeline to ClickUp, session timeouts and Mux video uploads.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Aug 2025 – Sep 2025</div>
+          <div>
+            <h3>Software Engineer Intern <span class="org">· JLabs</span></h3>
+            <p>Bug fixes and UI work on two products in Laravel 12, Fat-Free Framework, React and React Native, in a Scrum team.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Feb 2025 – Jul 2025</div>
+          <div>
+            <h3>Freelance Developer</h3>
+            <p>Built and deployed a full-stack web app (Nuxt 3, Vue 3, Laravel 11) on a VPS behind Nginx.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Jul 2023 – Aug 2023</div>
+          <div>
+            <h3>Software Engineer Intern <span class="org">· Azeus Systems</span></h3>
+            <p>Led frontend development of an internal web app in Vue 3 and Quasar.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Expected 2027</div>
+          <div>
+            <h3>BS Computer Science <span class="org">· University of the Philippines Los Baños</span></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div><b>Languages</b><span>TypeScript, JavaScript, SQL, Python, PowerShell, Bash, Go</span></div>
+          <div><b>Backend</b><span>NestJS, Django REST Framework, Laravel, BullMQ, Redis</span></div>
+          <div><b>Frontend</b><span>React, Next.js, TanStack Query, Tailwind, shadcn/ui, Vue 3</span></div>
+          <div><b>Data</b><span>PostgreSQL, Supabase, SQL Server, MongoDB</span></div>
+          <div><b>DevOps</b><span>GitHub Actions, Docker, Windows Server, IIS, Linux, Nginx</span></div>
+          <div><b>Automation &amp; AI</b><span>GoHighLevel, n8n, Claude Code, Codex, MCP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I'm looking for remote full-stack, backend or DevOps roles.</p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:ddjimenez555@gmail.com">ddjimenez555@gmail.com</a>
+          <a class="btn" href="https://github.com/DvaeFroot">github.com/DvaeFroot</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Dave Angelo D. Jimenez</div>
+  </footer>
+</body>
 </html>
