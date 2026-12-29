@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T12:17:31+00:00",
+  "title": "Design System: Dave Jimenez portfolio",
+  "extensions": {
+    "colorMeta": {
+      "field-yellow": {
+        "role": "primary",
+        "displayName": "Field Yellow",
+        "canonical": "#f2c230",
+        "tonalRamp": [
+          "#3a3012",
+          "#7d6008",
+          "#b2880b",
+          "#e6b10e",
+          "#f3c53a",
+          "#f6d56f",
+          "#fae6a9",
+          "#f9f6ec"
+        ]
+      },
+      "cover-ink": {
+        "role": "neutral",
+        "displayName": "Cover Ink",
+        "canonical": "#1f2326",
+        "tonalRamp": [
+          "#242729",
+          "#3c4349",
+          "#556068",
+          "#6e7c87",
+          "#8c98a1",
+          "#abb4ba",
+          "#ccd2d6",
+          "#f1f2f3"
+        ]
+      },
+      "cover-text": {
+        "role": "neutral",
+        "displayName": "Cover Text",
+        "canonical": "#2a2e31",
+        "tonalRamp": [
+          "#242728",
+          "#3d4347",
+          "#575f66",
+          "#717c84",
+          "#8e989e",
+          "#adb3b8",
+          "#ced2d5",
+          "#f2f2f3"
+        ]
+      },
+      "page-white": {
+        "role": "neutral",
+        "displayName": "Page White",
+        "canonical": "#f6f7f2",
+        "tonalRamp": [
+          "#2a2c21",
+          "#4c5233",
+          "#6c7548",
+          "#8c985d",
+          "#a5af7e",
+          "#bdc5a0",
+          "#d8dcc6",
+          "#f3f4f0"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#3a3f44",
+        "tonalRamp": [
+          "#242628",
+          "#3d4248",
+          "#575e66",
+          "#717a84",
+          "#8e969f",
+          "#acb2b9",
+          "#cdd1d5",
+          "#f2f2f3"
+        ]
+      },
+      "pencil-gray": {
+        "role": "neutral",
+        "displayName": "Pencil Gray",
+        "canonical": "#5b6268",
+        "tonalRamp": [
+          "#252628",
+          "#3e4347",
+          "#585f65",
+          "#727b83",
+          "#8f979d",
+          "#adb3b8",
+          "#ced1d4",
+          "#f2f2f3"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#c5cbc4",
+        "tonalRamp": [
+          "#252825",
+          "#3f463e",
+          "#5a6458",
+          "#758273",
+          "#929d90",
+          "#afb7ae",
+          "#cfd4ce",
+          "#f2f3f2"
+        ]
+      },
+      "check-red": {
+        "role": "tertiary",
+        "displayName": "Check Red",
+        "canonical": "#c8372d",
+        "tonalRamp": [
+          "#351a18",
+          "#6c1e18",
+          "#9a2a23",
+          "#c8372d",
+          "#d95d54",
+          "#e38882",
+          "#eeb8b4",
+          "#f7eeed"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the home cover."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "A case study's title on its cover."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "The closing invitation, set tight like display."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Entry sites, case-file titles, the email block line."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Numbers inside readings and asides."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section headings and table column heads, uppercase."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The cover pitch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Entries and case-study text."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Roles, captions, notes."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "check-draw",
+        "value": "stroke-dashoffset 0.5s cubic-bezier(0.16, 1, 0.3, 1), 0.08s stagger per row",
+        "purpose": "Check marks draw in once when the log first enters view; static under reduced motion."
+      },
+      {
+        "name": "cta-hover",
+        "value": "background-color 0.2s ease-out",
+        "purpose": "Email block deepens to black on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Email block",
+      "kind": "button",
+      "refersTo": "email-block",
+      "description": "Primary action at the foot of the cover.",
+      "html": "<a class=\"ds-email\" href=\"mailto:ddjimenez555@gmail.com\"><span>Email to arrange an interview →</span><small>ddjimenez555@gmail.com</small></a>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-email{display:block;text-decoration:none;background:#1f2326;color:#f2c230;padding:22px 24px;transition:background-color .2s ease-out}.ds-email span{display:block;font:700 30px/1.1 'Barlow Condensed','Arial Narrow',sans-serif}.ds-email small{display:block;font:500 17px Barlow,sans-serif;color:#f6f7f2;margin-top:2px}.ds-email:hover{background:#000}.ds-email:focus-visible{outline:3px solid #1f2326;outline-offset:4px}.ds-email:active{background:#000}"
+    },
+    {
+      "name": "Log row",
+      "kind": "custom",
+      "refersTo": "page",
+      "description": "One dated entry with a reading and a check.",
+      "html": "<table class=\"ds-log\"><tr><td class=\"ds-d\">2026 JAN – NOW</td><td class=\"ds-s\"><b>MetaWatt · lead-management API</b><span>Backend team lead</span></td><td class=\"ds-r\"><em>107</em> migrations · RLS on <em>31</em> tables</td><td class=\"ds-c\"><svg viewBox=\"0 0 22 18\" width=\"22\" height=\"18\" aria-hidden=\"true\"><path d=\"M2 10l6 6L20 2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></td></tr></table>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-log{border-collapse:collapse;width:100%;background:#f6f7f2;color:#3a3f44;font:400 18px/1.4 Barlow,sans-serif;font-variant-numeric:tabular-nums}.ds-log td{padding:18px 14px 18px 0;border-bottom:1px solid #c5cbc4;vertical-align:top}.ds-d{font:600 17px/1.3 'Barlow Condensed',sans-serif;color:#1f2326;width:130px}.ds-s b{display:block;font:700 24px/1.15 'Barlow Condensed',sans-serif;color:#1f2326}.ds-s span{color:#5b6268}.ds-r em{font:700 26px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#1f2326}.ds-c{width:44px;text-align:right}"
+    },
+    {
+      "name": "Section heading",
+      "kind": "custom",
+      "refersTo": "page",
+      "description": "Uppercase condensed label over a 2px ink rule.",
+      "html": "<h2 class=\"ds-h2\">Case files</h2>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-h2{font:700 18px/1 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#1f2326;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #1f2326}"
+    },
+    {
+      "name": "Cover readings",
+      "kind": "custom",
+      "refersTo": "cover",
+      "description": "Label-left, figure-right pairs on a case-study cover.",
+      "html": "<ul class=\"ds-readings\"><li><span>Database migrations</span><b>107</b></li><li><span>Security audit findings closed</span><b>11 / 16</b></li></ul>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-readings{list-style:none;margin:0;padding:0 24px;background:#f2c230;border-top:2px solid #1f2326;color:#2a2e31;font:400 16px Barlow,sans-serif}.ds-readings li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #1f232633}.ds-readings b{font:700 24px/1 'Barlow Condensed',sans-serif;color:#1f2326}"
+    },
+    {
+      "name": "Checked list",
+      "kind": "custom",
+      "refersTo": "page",
+      "description": "Case-study bullets marked with red checks.",
+      "html": "<ul class=\"ds-checked\"><li>Shipped 3 releases from offline packages.</li><li>Wrote the deployment runbooks the agency now uses.</li></ul>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-checked{list-style:none;margin:0;padding:0;font:400 18px/1.55 Barlow,sans-serif;color:#3a3f44;background:#f6f7f2}.ds-checked li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid #c5cbc4}.ds-checked li::before{content:'';position:absolute;left:4px;top:19px;width:16px;height:13px;background:no-repeat center/contain url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 18'%3E%3Cpath d='M2 10l6 6L20 2' fill='none' stroke='%23c8372d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")}"
+    },
+    {
+      "name": "Text link",
+      "kind": "nav",
+      "refersTo": "page",
+      "description": "Ink link with offset underline; red underline on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">Read the case study →</a>",
+      "css": ":host{--cover:#f2c230;--ink:#1f2326;--page:#f6f7f2;--graphite:#3a3f44;--muted:#5b6268;--rule:#c5cbc4;--red:#c8372d;font-family:Barlow,system-ui,sans-serif}.ds-link{color:#1f2326;font:700 20px/1 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}.ds-link:hover{text-decoration-color:#c8372d}.ds-link:focus-visible{outline:3px solid #c8372d;outline-offset:3px}.ds-link:active{color:#000}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Book",
+    "overview": "The site is an engineer's waterproof field book opened flat: a yellow cover on the left that says who Dave is and how to reach him, and a ruled page on the right where every job is logged as a dated entry with a measured reading and a red check. It is practical, exact and confident. Nothing on the page is decoration; rules, columns, numbers and checks are the whole visual vocabulary.\n\nRecruiters skim, so the cover never scrolls away on a wide screen and the email action sits at its foot. Numbers are set large and condensed so the reading of each entry lands before its prose. The user rejected the graph-paper grid of the first sketch as too busy: the page is ruled, never gridded.",
+    "keyCharacteristics": [
+      "Yellow cover column, sticky on wide screens, holding name, pitch, live Manila clock, profile links and the email block.",
+      "Ruled page with one faint red margin rule and plain hairline rows.",
+      "Figures in condensed bold with tabular numerals; prose in Barlow.",
+      "Red check marks as the only status signal.",
+      "No shadows, no rounded corners, no badges."
+    ],
+    "rules": [
+      {
+        "name": "The Whole-Region Rule",
+        "body": "Yellow appears as a full column or a full block, never as a tint, chip or highlight inside the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Means Checked Rule",
+        "body": "Red marks a verified result, the margin, or focus. It never colors prose or headings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reading-First Rule",
+        "body": "In an entry, the figure is set in Figure type and the words around it in Body, so the number is read first.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** log every role as a dated entry with a figure from the resume and a check when it is complete.",
+      "**Do** keep the email block visible in the first viewport at 1440×900 and 390×844, and repeat the address at the end of the page.",
+      "**Do** set every number in Figure type with tabular numerals.",
+      "**Do** use the margin rule and hairline rows to structure new pages."
+    ],
+    "donts": [
+      "**Don't** put a graph-paper grid or any texture behind the page; the user rejected it.",
+      "**Don't** add shadows, rounded corners, badges or tinted cards.",
+      "**Don't** use Field Yellow inside the page or Check Red for text.",
+      "**Don't** put a small label or eyebrow above a heading.",
+      "**Don't** add a claim or number that is not in the resume or a case study, or any detail that identifies the government client."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "738cdc24e43f8fb2c30efcb8182b587632102bc8fa9ec96cf9f522cb08a677a5"
+  }
+}

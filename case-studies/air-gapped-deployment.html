@@ -5,88 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Case study: Air-gapped government deployment · Dave Jimenez</title>
   <meta name="description" content="Deploying and hardening a records system for a government financial agency on air-gapped, on-premise servers.">
+  <meta name="theme-color" content="#f2c230">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="../index.html">Dave Jimenez</a>
-      <nav><a href="../index.html#work">Work</a><a href="../index.html#contact">Contact</a></nav>
-    </div>
+<div class="book">
+  <header class="cover">
+    <a class="back" href="../index.html">← Dave Jimenez</a>
+    <h1 class="title">Air-gapped government deployment</h1>
+    <p>Sage Business Solutions · junior DevOps consultant and frontend developer · July to December 2026</p>
+    <ul class="readings" aria-label="Figures">
+      <li><span>Releases from offline packages</span><b>3</b></li>
+      <li><span>Downtime per release</span><b>2–6 min</b></li>
+      <li><span>Security audit findings closed</span><b>11 / 16</b></li>
+      <li><span>Staff accounts on AD sign-in</span><b>44</b></li>
+    </ul>
+    <a class="cta" href="mailto:ddjimenez555@gmail.com?subject=Interview%20with%20Dave%20Jimenez">
+      <span>Email to arrange an interview →</span>
+      <small>ddjimenez555@gmail.com</small>
+    </a>
   </header>
 
-  <main>
-    <section class="cs-hero">
-      <div class="wrap">
-        <a class="back" href="../index.html#work">← Back to work</a>
-        <h1>Air-gapped government deployment</h1>
-        <p class="lead">
-          Deploying, upgrading and securing a records system for a Philippine government financial agency, on on-premise
-          servers with no internet access.
-        </p>
-        <ul class="tags"><li>Windows Server</li><li>IIS</li><li>SQL Server</li><li>Active Directory</li><li>PowerShell</li><li>.NET</li><li>React</li><li>TypeScript</li></ul>
-        <div class="stats">
-          <div class="stat"><b>3</b><span>releases shipped from offline packages</span></div>
-          <div class="stat"><b>2–6 min</b><span>downtime per release</span></div>
-          <div class="stat"><b>11 / 16</b><span>security audit findings closed</span></div>
-          <div class="stat"><b>44</b><span>staff accounts on AD sign-in</span></div>
-        </div>
-      </div>
+  <main class="page cs">
+    <p class="aside-note">This was a government engagement under confidentiality, so the agency and system are not named and there are no screenshots.</p>
+
+    <section aria-labelledby="ctx">
+      <h2 id="ctx">Context</h2>
+      <p>The agency runs the system on its own servers inside a network with no internet connection. Nothing can be downloaded during an install, so every dependency, update and fix has to arrive as an offline package. A vulnerability assessment and penetration test (VAPT) had also produced a list of findings to fix.</p>
     </section>
 
-    <section class="cs-body">
-      <div class="wrap">
-        <p class="note">This was a government engagement under confidentiality, so the agency and system are not named and there are no screenshots.</p>
-
-        <h2>Context</h2>
-        <p>
-          The agency runs the system on its own servers inside a network with no internet connection. Nothing can be
-          downloaded during an install, so every dependency, update and fix has to arrive as an offline package.
-          A vulnerability assessment and penetration test (VAPT) had also produced a list of findings to fix.
-        </p>
-
-        <h2>My role</h2>
-        <p>
-          Junior DevOps consultant and frontend developer at Sage Business Solutions, July to December 2026. I owned the
-          deployments on site and the security fixes, and I built several frontend screens.
-        </p>
-
-        <h2>Releases without internet</h2>
-        <ul>
-          <li>Shipped 3 releases from offline packages. Each started with a verified backup and kept downtime to 2–6 minutes.</li>
-          <li>Found and fixed 4 defects in the vendor's installer that broke installs in this environment.</li>
-          <li>Wrote the deployment runbooks the agency's own IT team now uses.</li>
-        </ul>
-
-        <h2>Security hardening</h2>
-        <p>Closed 11 of the 16 findings from the vulnerability assessment and penetration test:</p>
-        <ul>
-          <li>TLS hardening: disabled TLS 1.0 and 1.1, and removed 3DES and static-RSA cipher suites so connections use forward secrecy.</li>
-          <li>HTTPS enforced, with HTTP redirected.</li>
-          <li>Security headers (HSTS, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy)
-            added through IIS rewrite rules, and server version banners removed.</li>
-          <li>SQL Server set to force encrypted connections.</li>
-          <li>All changes scripted in PowerShell, with the server's settings captured before each change so it could be rolled back.</li>
-        </ul>
-
-        <h2>Identity and frontend</h2>
-        <ul>
-          <li>Set up 44 staff accounts with Windows (Active Directory) sign-in, so staff use their existing network logins.</li>
-          <li>Built React and TypeScript screens for role management, checkbook management and an overview dashboard.</li>
-        </ul>
-
-        <h2>What I took from it</h2>
-        <p>
-          Without internet access you can't fix things on the fly. Every step has to be written down, tested ahead of
-          time, and reversible. That habit of verified backups, rehearsed steps and runbooks someone else can follow is
-          how I approach any production deployment now.
-        </p>
-
-        <p style="margin-top:40px"><a href="../index.html#work">← Back to work</a></p>
-      </div>
+    <section aria-labelledby="releases">
+      <h2 id="releases">Releases without internet</h2>
+      <ul>
+        <li>Shipped 3 releases from offline packages. Each started with a verified backup and kept downtime to 2–6 minutes.</li>
+        <li>Found and fixed 4 defects in the vendor's installer that broke installs in this environment.</li>
+        <li>Wrote the deployment runbooks the agency's own IT team now uses.</li>
+      </ul>
     </section>
+
+    <section aria-labelledby="hardening">
+      <h2 id="hardening">Security hardening</h2>
+      <p>Closed 11 of the 16 findings from the vulnerability assessment and penetration test:</p>
+      <ul>
+        <li>TLS hardening: disabled TLS 1.0 and 1.1, and removed 3DES and static-RSA cipher suites so connections use forward secrecy.</li>
+        <li>HTTPS enforced, with HTTP redirected.</li>
+        <li>Security headers (HSTS, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy) added through IIS rewrite rules, and server version banners removed.</li>
+        <li>SQL Server set to force encrypted connections.</li>
+        <li>All changes scripted in PowerShell, with the server's settings captured before each change so it could be rolled back.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="identity">
+      <h2 id="identity">Identity and frontend</h2>
+      <ul>
+        <li>Set up 44 staff accounts with Windows (Active Directory) sign-in, so staff use their existing network logins.</li>
+        <li>Built React and TypeScript screens for role management, checkbook management and an overview dashboard.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="lesson">
+      <h2 id="lesson">What I took from it</h2>
+      <p>Without internet access you can't fix things on the fly. Every step has to be written down, tested ahead of time, and reversible. That habit of verified backups, rehearsed steps and runbooks someone else can follow is how I approach any production deployment now.</p>
+      <p><a href="../index.html#files-h">← Back to case files</a></p>
+    </section>
+
+    <footer>© 2026 Dave Angelo D. Jimenez · <a href="https://www.linkedin.com/in/dave-angelo-jimenez-2299a4238/">LinkedIn</a> · <a href="../resume-dave-jimenez.pdf">Resume PDF</a></footer>
   </main>
-
-  <footer><div class="wrap">© 2026 Dave Angelo D. Jimenez · <a href="mailto:ddjimenez555@gmail.com">ddjimenez555@gmail.com</a></div></footer>
+</div>
 </body>
 </html>

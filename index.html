@@ -3,188 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dave Jimenez · Full-Stack Developer</title>
-  <meta name="description" content="Dave Angelo D. Jimenez: full-stack developer and junior DevOps engineer. NestJS, Supabase/Postgres, React/Next.js, Docker.">
+  <title>Dave Jimenez · Full-stack developer and junior DevOps engineer</title>
+  <meta name="description" content="Dave Angelo D. Jimenez, full-stack developer and junior DevOps engineer in Quezon City. NestJS and Supabase backends, air-gapped deployments, security hardening.">
+  <meta property="og:title" content="Dave Jimenez · Full-stack developer and junior DevOps engineer">
+  <meta property="og:description" content="Backends and the servers under them: a NestJS lead API with 107 migrations, and a hardened air-gapped government deployment.">
+  <meta property="og:url" content="https://dvaefroot.github.io/">
+  <meta name="theme-color" content="#f2c230">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="clock.js" defer></script>
 </head>
 <body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="#top">Dave Jimenez</a>
-      <nav>
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+<div class="book">
+  <header class="cover">
+    <h1>Dave Angelo D. Jimenez</h1>
+    <p>Full-stack developer and junior DevOps engineer. I build backends and the servers under them.</p>
+    <p class="clock" data-clock><b>Quezon City, Philippines</b>Manila time, UTC+8. Open to remote roles.</p>
+    <nav class="cover-links" aria-label="Profiles">
+      <a href="resume-dave-jimenez.pdf">Resume PDF</a>
+      <a href="https://github.com/DvaeFroot">GitHub</a>
+      <a href="https://www.linkedin.com/in/dave-angelo-jimenez-2299a4238/">LinkedIn</a>
+    </nav>
+    <a class="cta" href="mailto:ddjimenez555@gmail.com?subject=Interview%20with%20Dave%20Jimenez">
+      <span>Email to arrange an interview →</span>
+      <small>ddjimenez555@gmail.com</small>
+    </a>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="wrap">
-        <h1>Dave Angelo D. Jimenez</h1>
-        <p class="role">Full-stack developer · Junior DevOps engineer</p>
-        <p class="lead">
-          I build backends and the infrastructure under them. I led the backend of a lead-management platform
-          (NestJS, Supabase, CRM integration) and its intern team, and I deployed and hardened a government records system
-          on air-gapped servers. Based in Quezon City, Philippines, and open to remote roles.
-        </p>
-        <div class="btns">
-          <a class="btn primary" href="mailto:ddjimenez555@gmail.com">Email me</a>
-          <a class="btn" href="https://github.com/DvaeFroot">GitHub</a>
-          <a class="btn" href="#work">See my work</a>
-        </div>
-        <div class="stats">
-          <div class="stat"><b>100+</b><span>production releases run</span></div>
-          <div class="stat"><b>123</b><span>pull requests reviewed as team lead</span></div>
-          <div class="stat"><b>31</b><span>tables secured with row-level security</span></div>
-          <div class="stat"><b>11 / 16</b><span>security audit findings closed</span></div>
-        </div>
-      </div>
+  <main class="page">
+    <section aria-labelledby="log-h">
+      <h2 id="log-h">Log</h2>
+      <table class="log">
+        <thead><tr><th scope="col">Date</th><th scope="col">Site</th><th scope="col">Reading</th><th scope="col"><span class="vh">Status</span>OK</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="d">2026 Jan – now</td>
+            <td class="s"><b>MetaWatt · lead-management API</b><span>Backend team lead, part-time</span></td>
+            <td class="r"><em>6/10</em> NestJS modules · <em>107</em> migrations · <em>603</em> of 789 tests · row-level security on <em>31</em> tables. <a href="case-studies/lead-management-api.html">Case study</a></td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2026 Jan – now</td>
+            <td class="s"><b>MetaWatt · intern team and Eduverse</b><span>Reviews, releases, CI/CD</span></td>
+            <td class="r"><em>123</em> pull requests reviewed · <em>100+</em> production releases · CI/CD on <em>5</em> repos. Bug-report pipeline to ClickUp, Mux video uploads.</td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2026 Jul – Dec</td>
+            <td class="s"><b>Sage Business Solutions · air-gapped government deployment</b><span>Junior DevOps consultant and frontend developer</span></td>
+            <td class="r"><em>3</em> offline releases, <em>2–6 min</em> downtime each · <em>11/16</em> security audit findings closed · <em>44</em> staff on Active Directory sign-in. <a href="case-studies/air-gapped-deployment.html">Case study</a></td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2026 Jun – Jul</td>
+            <td class="s"><b>Sage Business Solutions · ledger API</b><span>Backend and API development intern</span></td>
+            <td class="r">Django REST APIs on PostgreSQL and TigerBeetle: invoices, audit logs, idempotency. Fixed a startup failure caused by Docker seccomp limits on io_uring.</td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2025 Aug – Sep</td>
+            <td class="s"><b>JLabs</b><span>Software engineer intern</span></td>
+            <td class="r">Bug fixes and UI work on two products in Laravel 12, React and React Native, in a Scrum team.</td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2025 Feb – Jul</td>
+            <td class="s"><b>Freelance</b><span>Full-stack developer</span></td>
+            <td class="r">Built and deployed a Nuxt 3 and Laravel 11 web app on a VPS behind Nginx.</td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">2023 Jul – Aug</td>
+            <td class="s"><b>Azeus Systems</b><span>Software engineer intern</span></td>
+            <td class="r">Led frontend development of an internal web app in Vue 3 and Quasar.</td>
+            <td class="c"><svg viewBox="0 0 22 18" role="img" aria-label="Done"><path d="M2 10l6 6L20 2" fill="none" stroke="#c8372d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td class="d">Expected 2027</td>
+            <td class="s"><b>University of the Philippines Los Baños</b><span>BS Computer Science</span></td>
+            <td class="r">In progress.</td>
+            <td class="c"></td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <section id="work">
-      <div class="wrap">
-        <h2>Selected work</h2>
+    <section aria-labelledby="files-h">
+      <h2 id="files-h">Case files</h2>
 
-        <article class="card">
+      <article class="file">
+        <div>
           <h3>Lead-management API</h3>
-          <p class="meta">MetaWatt · Backend team lead · 2026–present</p>
-          <p>
-            Backend for a platform that takes leads from web scrapers, stores them in Postgres, syncs them to a CRM,
-            and tracks them through to legal follow-up.
-          </p>
-          <ul>
-            <li>Built 6 of the API's 10 NestJS modules, with 107 database migrations and 603 of its 789 tests.</li>
-            <li>Integrated GoHighLevel CRM through a retrying job queue and signed webhooks, then backfilled 1,977 leads.</li>
-            <li>Added row-level security to 31 tables, plus API keys, rate limits and error monitoring.</li>
-            <li>Led the intern team: reviewed 123 pull requests, set up CI/CD for 5 repositories, wrote onboarding guides.</li>
-          </ul>
-          <ul class="tags"><li>NestJS</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>BullMQ</li><li>Redis</li><li>GitHub Actions</li></ul>
-          <div class="links"><a href="case-studies/lead-management-api.html">Read the case study →</a></div>
-        </article>
+          <p class="meta">MetaWatt · backend team lead · 2026–present</p>
+          <p>Backend for a platform that takes leads from web scrapers, stores them in Postgres, syncs them to GoHighLevel CRM through a retrying job queue and signed webhooks, and tracks each one through to legal follow-up.</p>
+          <a class="more" href="case-studies/lead-management-api.html">Read the case study →</a>
+        </div>
+        <aside aria-label="Lead API figures">
+          <dl>
+            <dt>107</dt><dd>database migrations</dd>
+            <dt>31</dt><dd>tables under row-level security</dd>
+            <dt>1,977</dt><dd>leads backfilled to the CRM</dd>
+          </dl>
+        </aside>
+      </article>
 
-        <article class="card">
+      <article class="file">
+        <div>
           <h3>Air-gapped government deployment</h3>
-          <p class="meta">Sage Business Solutions · Junior DevOps consultant · 2026</p>
-          <p>
-            Deployed and secured a records system for a Philippine government financial agency on on-premise servers
-            with no internet access.
-          </p>
-          <ul>
-            <li>Shipped 3 releases from offline packages, with verified backups and 2–6 minutes of downtime each.</li>
-            <li>Closed 11 of 16 security audit (VAPT) findings: TLS hardening, HTTPS, security headers, SQL encryption.</li>
-            <li>Fixed 4 vendor installer defects and wrote the runbooks the agency's IT team now uses.</li>
-          </ul>
-          <ul class="tags"><li>Windows Server</li><li>IIS</li><li>SQL Server</li><li>Active Directory</li><li>PowerShell</li><li>React</li></ul>
-          <div class="links"><a href="case-studies/air-gapped-deployment.html">Read the case study →</a></div>
-        </article>
+          <p class="meta">Sage Business Solutions · junior DevOps consultant · 2026</p>
+          <p>Deployed, upgraded and hardened a records system for a Philippine government financial agency on on-premise servers with no internet access: offline releases, TLS and header hardening, and runbooks the agency's IT team now uses.</p>
+          <a class="more" href="case-studies/air-gapped-deployment.html">Read the case study →</a>
+        </div>
+        <aside aria-label="Deployment figures">
+          <dl>
+            <dt>3</dt><dd>releases from offline packages</dd>
+            <dt>2–6</dt><dd>minutes of downtime each</dd>
+            <dt>11/16</dt><dd>audit findings closed</dd>
+          </dl>
+        </aside>
+      </article>
 
-        <article class="card">
-          <h3>ML CheatSheet: game data API and frontend</h3>
+      <article class="file">
+        <div>
+          <h3>ML CheatSheet</h3>
           <p class="meta">Personal project · 2026</p>
-          <img src="assets/mlegends-champion.webp" alt="ML CheatSheet champion page showing base stats, abilities and skins" loading="lazy" width="1200" height="755">
-          <p>
-            A NestJS API that scrapes the Mobile Legends wiki every day, records every change in Postgres, and serves it
-            behind tiered rate limits for RapidAPI. A Next.js frontend shows champions, items and the history of each scrape.
-          </p>
-          <ul>
-            <li>Scheduled scraping of about 135 champions and 131 items, with a per-run audit log and field-level change history.</li>
-            <li>Read and admin access through separate keys, checked in constant time; daily rate limits per subscription tier.</li>
-            <li>OpenAPI docs, a Bruno request collection, multi-stage Docker builds, deployed to Fly.io.</li>
-          </ul>
-          <ul class="tags"><li>NestJS</li><li>Supabase</li><li>Cheerio</li><li>Next.js 16</li><li>React 19</li><li>Docker</li><li>Fly.io</li></ul>
+          <p>A NestJS API that scrapes the Mobile Legends wiki every day, records each change in Postgres, and serves it behind per-tier rate limits for RapidAPI, with a Next.js frontend for champions, items and scrape history.</p>
           <div class="links">
-            <a href="https://github.com/DvaeFroot/mlegends-api">API code →</a>
-            <a href="https://github.com/DvaeFroot/mlegends-ui">Frontend code →</a>
+            <a class="more" href="https://github.com/DvaeFroot/mlegends-api">API code →</a>
+            <a class="more" href="https://github.com/DvaeFroot/mlegends-ui">Frontend code →</a>
           </div>
-        </article>
-      </div>
+        </div>
+        <aside aria-label="ML CheatSheet figures">
+          <dl>
+            <dt>135</dt><dd>champions refreshed daily</dd>
+            <dt>131</dt><dd>items refreshed daily</dd>
+            <dt>4</dt><dd>rate-limit tiers</dd>
+          </dl>
+        </aside>
+        <figure>
+          <img src="assets/mlegends-champion.webp" alt="ML CheatSheet champion page for Layla: base stats, four abilities with highlighted damage numbers, and a skins gallery" width="1200" height="755">
+          <figcaption>Champion page, rendered from the API's data.</figcaption>
+        </figure>
+      </article>
     </section>
 
-    <section id="experience">
-      <div class="wrap">
-        <h2>Experience</h2>
-        <div class="job">
-          <div class="when">Jul 2026 – Dec 2026</div>
-          <div>
-            <h3>Junior DevOps Consultant &amp; Frontend Developer <span class="org">· Sage Business Solutions</span></h3>
-            <p>Air-gapped deployment and security hardening for a government agency. React and TypeScript screens for role management, checkbook management and an overview dashboard.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Jun 2026 – Jul 2026</div>
-          <div>
-            <h3>Backend &amp; API Development Intern <span class="org">· Sage Business Solutions</span></h3>
-            <p>Django REST APIs for a financial ledger on PostgreSQL and TigerBeetle: invoices, audit logs, idempotency. Fixed a TigerBeetle startup failure caused by Docker seccomp/io_uring limits.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Jan 2026 – present</div>
-          <div>
-            <h3>Backend Team Lead (part-time) <span class="org">· MetaWatt</span></h3>
-            <p>Lead-management API and intern team lead. Also shipped features for the Eduverse learning platform: a bug-report pipeline to ClickUp, session timeouts and Mux video uploads.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Aug 2025 – Sep 2025</div>
-          <div>
-            <h3>Software Engineer Intern <span class="org">· JLabs</span></h3>
-            <p>Bug fixes and UI work on two products in Laravel 12, Fat-Free Framework, React and React Native, in a Scrum team.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Feb 2025 – Jul 2025</div>
-          <div>
-            <h3>Freelance Developer</h3>
-            <p>Built and deployed a full-stack web app (Nuxt 3, Vue 3, Laravel 11) on a VPS behind Nginx.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Jul 2023 – Aug 2023</div>
-          <div>
-            <h3>Software Engineer Intern <span class="org">· Azeus Systems</span></h3>
-            <p>Led frontend development of an internal web app in Vue 3 and Quasar.</p>
-          </div>
-        </div>
-        <div class="job">
-          <div class="when">Expected 2027</div>
-          <div>
-            <h3>BS Computer Science <span class="org">· University of the Philippines Los Baños</span></h3>
-          </div>
-        </div>
-      </div>
+    <section aria-labelledby="kit-h">
+      <h2 id="kit-h">Kit</h2>
+      <dl class="kit">
+        <dt>Backend</dt><dd>NestJS, Django REST Framework, Laravel, BullMQ, Redis</dd>
+        <dt>Data</dt><dd>PostgreSQL, Supabase, SQL Server, MongoDB</dd>
+        <dt>DevOps</dt><dd>GitHub Actions, Docker, Windows Server, IIS, Linux, Nginx</dd>
+        <dt>Frontend</dt><dd>React, Next.js, TanStack Query, Tailwind, shadcn/ui, Vue 3</dd>
+        <dt>Languages</dt><dd>TypeScript, JavaScript, SQL, Python, PowerShell, Bash, Go</dd>
+        <dt>Automation</dt><dd>GoHighLevel, n8n, Claude Code, Codex, MCP</dd>
+      </dl>
     </section>
 
-    <section id="skills">
-      <div class="wrap">
-        <h2>Skills</h2>
-        <div class="skills">
-          <div><b>Languages</b><span>TypeScript, JavaScript, SQL, Python, PowerShell, Bash, Go</span></div>
-          <div><b>Backend</b><span>NestJS, Django REST Framework, Laravel, BullMQ, Redis</span></div>
-          <div><b>Frontend</b><span>React, Next.js, TanStack Query, Tailwind, shadcn/ui, Vue 3</span></div>
-          <div><b>Data</b><span>PostgreSQL, Supabase, SQL Server, MongoDB</span></div>
-          <div><b>DevOps</b><span>GitHub Actions, Docker, Windows Server, IIS, Linux, Nginx</span></div>
-          <div><b>Automation &amp; AI</b><span>GoHighLevel, n8n, Claude Code, Codex, MCP</span></div>
-        </div>
+    <section class="close" aria-labelledby="close-h">
+      <h2 id="close-h">Next entry</h2>
+      <p>Hiring a remote backend or DevOps developer? Let's talk.</p>
+      <a class="mail" href="mailto:ddjimenez555@gmail.com?subject=Interview%20with%20Dave%20Jimenez">ddjimenez555@gmail.com</a>
+      <div class="others">
+        <a href="resume-dave-jimenez.pdf">Resume PDF</a>
+        <a href="https://www.linkedin.com/in/dave-angelo-jimenez-2299a4238/">LinkedIn</a>
+        <a href="https://github.com/DvaeFroot">GitHub</a>
       </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <h2>Contact</h2>
-        <p>I'm looking for remote full-stack, backend or DevOps roles.</p>
-        <div class="btns">
-          <a class="btn primary" href="mailto:ddjimenez555@gmail.com">ddjimenez555@gmail.com</a>
-          <a class="btn" href="https://github.com/DvaeFroot">github.com/DvaeFroot</a>
-        </div>
-      </div>
+      <footer>© 2026 Dave Angelo D. Jimenez</footer>
     </section>
   </main>
-
-  <footer>
-    <div class="wrap">© 2026 Dave Angelo D. Jimenez</div>
-  </footer>
+</div>
 </body>
 </html>
